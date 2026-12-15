@@ -1,0 +1,17 @@
+{
+  "name": "jsonbench-cli",
+  "version": "0.1.0",
+  "description": "A small dependency-free JSON validation and formatting CLI",
+  "type": "module",
+  "bin": {
+    "jsonbench": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": ["json", "cli", "formatter", "validator"]
+}

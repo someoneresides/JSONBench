@@ -1,0 +1,10 @@
+{
+  "project": "JSONBench",
+  "active": true,
+  "version": 1,
+  "tags": ["json", "cli", "developer-tools"],
+  "metadata": {
+    "license": "MIT",
+    "notes": null
+  }
+}
